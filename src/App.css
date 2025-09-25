@@ -1,0 +1,17 @@
+.App {
+  text-align: left;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Section backgrounds alternating */
+section:nth-child(even) {
+  background: var(--bg-light);
+}
+
+section:nth-child(odd) {
+  background: var(--bg-white);
+}

@@ -1,0 +1,17 @@
+.trend-analysis{padding:3rem 0;background:linear-gradient(180deg,#ffffff 0%, #f7f9ff 100%)}
+.trend-analysis .lead{color:var(--text-light);max-width:900px;margin:0 auto 1rem;text-align:center}
+.analysis-grid{display:grid;grid-template-columns:2fr 1fr;gap:1.5rem;align-items:start}
+.chart-card{background:var(--bg-white);padding:1rem;border-radius:12px;box-shadow:var(--shadow-sm);border:1px solid var(--border-color)}
+.top-viral{background:var(--bg-white);padding:1rem;border-radius:12px;border:1px solid var(--border-color)}
+.top-viral ul{list-style:none;padding:0;margin:0}
+.viral-item{display:flex;justify-content:space-between;align-items:center;padding:0.8rem 0;border-bottom:1px dashed var(--border-color)}
+.viral-title{display:block}
+.viral-platform{display:block;font-size:0.85rem;color:var(--text-light)}
+.viral-metric{font-weight:700;margin-right:0.5rem}
+.viral-growth{color:var(--secondary-color);font-weight:700}
+.hint{font-size:0.9rem;color:var(--text-light);margin-top:1rem}
+.analysis-notes{margin-top:1.5rem;background:transparent}
+
+@media (max-width: 900px){
+  .analysis-grid{grid-template-columns:1fr;}
+}

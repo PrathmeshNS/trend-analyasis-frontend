@@ -1,0 +1,5 @@
+.data-sources{padding:4rem 0;background:linear-gradient(180deg,#ffffff 0%, #fbfbff 100%)}
+.data-sources .lead{max-width:900px;margin:0 auto 1rem;color:var(--text-light)}
+.sources-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin-top:2rem}
+.source-card{background:var(--bg-white);padding:1.5rem;border-radius:12px;border:1px solid var(--border-color)}
+.note{margin-top:1.5rem;color:var(--text-light);font-size:0.95rem}

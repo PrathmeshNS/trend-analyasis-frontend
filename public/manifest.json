@@ -1,0 +1,8 @@
+{
+  "short_name": "Trends",
+  "name": "Trends Dashboard",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d6efd"
+}
